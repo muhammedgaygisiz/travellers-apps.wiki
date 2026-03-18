@@ -19,6 +19,7 @@ Do we have overlaps to be considered?
 
 ### Priorization
 Eid Campagne:
+
 https://github.com/muhammedgaygisiz/travellers-apps/issues/676: Create example business profile and link to example bite trail
 
 https://github.com/muhammedgaygisiz/travellers-apps/issues/677: Adjust profile page for business profile
