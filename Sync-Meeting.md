@@ -10,7 +10,7 @@ Time: 20.00 - 20.30
 
 ## Topics
 Last update xx.xx.xxxx
-- Should we prioritize social media? (Christina in Lead)
+- Should we prioritize social media? (Kristina in Lead)
 - Status startup founding
 - Should we do a pilot go live in one country? Which shouldmit be? Candidate Malta.
 
@@ -18,10 +18,16 @@ Last update xx.xx.xxxx
 Do we have overlaps to be considered? 
 
 ### Priorization
-What are the next stories to be implemented?
+Eid Campagne:
+https://github.com/muhammedgaygisiz/travellers-apps/issues/676: Create example business profile and link to example bite trail
+https://github.com/muhammedgaygisiz/travellers-apps/issues/677: Adjust profile page for business profile
+https://github.com/muhammedgaygisiz/travellers-apps/issues/678: assign example user to business account
 
 ### Refinment
 What stories should/did we refine
+Eid Campagne: https://github.com/muhammedgaygisiz/travellers-apps/issues/266
 
 ### Demo
 Short demo of current state, max. 2 minutes per person
+- Market Place Page
+- (Free) Bite Trail Page
