@@ -12,7 +12,7 @@ Time: 20.00 - 20.30
 Last update xx.xx.xxxx
 - Should we prioritize social media? (Christina in Lead)
 - Status startup founding
-= Should we do a pilot go live in one country? Which shouldmit be? Candidate Malta.
+- Should we do a pilot go live in one country? Which shouldmit be? Candidate Malta.
 
 ### Overlaps to consider
 Do we have overlaps to be considered? 
