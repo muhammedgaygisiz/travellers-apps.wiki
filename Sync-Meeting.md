@@ -27,7 +27,8 @@ https://github.com/muhammedgaygisiz/travellers-apps/issues/677: Adjust profile p
 https://github.com/muhammedgaygisiz/travellers-apps/issues/678: assign example user to business account
 
 ### Refinment
-What stories should/did we refine
+What stories should/did we refine?
+
 Eid Campagne: https://github.com/muhammedgaygisiz/travellers-apps/issues/266
 
 ### Demo
