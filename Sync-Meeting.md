@@ -11,7 +11,7 @@ Time: 20.00 - 20.30
 ## Topics
 Last update xx.xx.xxxx
 - Should we prioritize social media? (Kristina in Lead)
-- Status startup founding
+- Status startup founding -> Request for initial consultation sent. Requested for Monday March 23rd, 10:30. 
 - Should we do a pilot go live in one country? Which shouldmit be? Candidate Malta.
 
 ### Overlaps to consider
