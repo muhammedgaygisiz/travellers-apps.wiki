@@ -9,13 +9,22 @@ Day: Thursday
 Time: 20.00 - 20.30
 
 ## Topics
-Last update xx.xx.xxxx
-- Should we prioritize social media? (Kristina in Lead)
-- Status startup founding -> Request for initial consultation sent. Requested for Monday March 23rd, 10:30. 
-- Should we do a pilot go live in one country? Which shouldmit be? Candidate Malta.
+Last update 19.03.2026
+*  Should we prioritize social media? (Kristina in Lead)
+    * Ask Kristina for a rough concept (platforms, what kind, responsibility, etc.) on how social media presence could look. Initially without explicitly naming app but making people wonder whats coming. -> Mo organises it
+    * Secondary the corporate design should be in focus.
+* Status startup founding -> Request for initial consultation sent. Requested for Monday March 23rd, 10:30. Potentially visit courses
+* Should we do a pilot go live in one country? Which should it be? Candidate: Malta. - Mo does communication
+    * Pros: Small country, reputation damage in worst case small. Lots of Big Tech use that.
+    * Alternative idea: First a beta test with a small amount of people. If successful go live in Malta. Each person recruits 5 persons
+* Two domains were registered and work. Also E-Mails via Workspace were configured. -> Mo updates mail on privacy pages to official anonymized mail-adress.
+
+### Status
+* Business Features: No progress. -> Sam organizes a Meeting with Kristina and Säm.
+* Eid Campagne: Refinement done. Issues and Epic were created. 22 issues, 6 done (only web)
 
 ### Overlaps to consider
-Do we have overlaps to be considered? 
+Currently not.
 
 ### Priorization
 Eid Campagne:
