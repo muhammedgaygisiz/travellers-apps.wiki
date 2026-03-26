@@ -9,7 +9,7 @@ Day: Thursday
 Time: 20.00 - 20.30
 
 ## Topics
-Last update 19.03.2026
+Last update 26.03.2026
 *  Should we prioritize social media? (Kristina in Lead)
     * Ask Kristina for a rough concept (platforms, what kind, responsibility, etc.) on how social media presence could look. Initially without explicitly naming app but making people wonder whats coming. -> Mo organises it
     * Secondary the corporate design should be in focus.
@@ -18,6 +18,7 @@ Last update 19.03.2026
     * Pros: Small country, reputation damage in worst case small. Lots of Big Tech use that.
     * Alternative idea: First a beta test with a small amount of people. If successful go live in Malta. Each person recruits 5 persons
 * Two domains were registered and work. Also E-Mails via Workspace were configured. -> Mo updates mail on privacy pages to official anonymized mail-adress.
+* Put notes of meeting in https://github.com/muhammedgaygisiz/travellers-apps/wiki/Notes-about-the-Business
 
 ### Status
 * Business Features: No progress. -> Sam organizes a Meeting with Kristina and Säm.
