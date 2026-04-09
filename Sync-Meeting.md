@@ -10,27 +10,22 @@ Time: 20.00 - 20.30
 
 ## Topics
 Last update 26.03.2026
-*  Should we prioritize social media? (Kristina in Lead)
-    * Ask Kristina for a rough concept (platforms, what kind, responsibility, etc.) on how social media presence could look. Initially without explicitly naming app but making people wonder whats coming. -> Mo organises it
-    * Secondary the corporate design should be in focus. -> Color was decidedd (Blue)
 * Should we do a pilot go live in one country? Which should it be? Candidate: Malta. - Mo does communication
-    * Pros: Small country, reputation damage in worst case small. Lots of Big Tech use that.
-    * Alternative idea: First a beta test with a small amount of people. If successful go live in Malta. Each person recruits 3 persons
-* Two domains were registered and work. Also E-Mails via Workspace were configured. -> Mo updates mail on privacy pages to official anonymized mail-adress.
-* Put notes of meeting in https://github.com/muhammedgaygisiz/travellers-apps/wiki/Notes-about-the-Business
+  * Malta is not an option, need to think of an alternative
+* Short Business Analysis about pilot. -> Mo and Dani will have a look at it.
+* Two new potential devs from Italy, interested in participating.
 
 ### Status
-* Business Features: A regular meeting was setup.
-* Eid Campagne: Refinement done. Issues and Epic were created. Only a few implementation stories open. Meeting with stakeholders will follow soon.
+* Business Features: A regular meeting was setup and first meeting was done. 
+  * First two epics were defined. Needs to be refined (next week). 
+* Eid Campagne: Just 3 Stories missing, one big (internationalization). Afterwards Mo will help in Business Features.
 
 ### Overlaps to consider
-Currently not.
+* Internationalization has no impact currently
 
 ### Priorization
-None
-
-### Refinment
-Not needed.
+1. Finish internationalization
+1. Refine epics
 
 ### Demo
 Short demo of current state, max. 2 minutes per person
