@@ -9,23 +9,39 @@ Day: Thursday
 Time: 20.00 - 20.30
 
 ## Topics
-Last update 26.03.2026
+Last update 16.04.2026
 * Should we do a pilot go live in one country? Which should it be? Candidate: Malta. - Mo does communication
   * Malta is not an option, need to think of an alternative
 * Short Business Analysis about pilot. -> Mo and Dani will have a look at it.
 * Two new potential devs from Italy, interested in participating.
+* There is an app that has a similar scope. -> Mo and Dani will have a look at it. Potentially there are even more and active once. 
+  * The app is not further developed. (Called Eaten.io)
+  * Only iOS App available, Android link is dead. Only version without login possible.
+  * The did a founding once
+  * Development was stopped 5 years ago
+* Eid Campagne: Mo‘s father is actively supporting the contact to the interested party.
+* New Social Media Responsible needs to be found and defined
+* Mo is organizing PixelArts for Trophys
+* Register appname
+
+### Tasks
+* Have a look at the competition -> Dani & Mo
+* Organize reviews for localization files -> Mo
+* Register appname -> Dani & Mo
 
 ### Status
 * Business Features: A regular meeting was setup and first meeting was done. 
   * First two epics were defined. Needs to be refined (next week). 
 * Eid Campagne: Just 3 Stories missing, one big (internationalization). Afterwards Mo will help in Business Features.
+  * Internationalization finished -> Json Files were generated with AI, needs checking.
+  * Web-Version supports it, apps in progress.
 
 ### Overlaps to consider
-* Internationalization has no impact currently
+* Internationalization had an impact on the story of Säm.
 
 ### Priorization
-1. Finish internationalization
-1. Refine epics
+1. Resolve iternationalization conflict with first Business Feature Story.
+1. Refine epics -> previous slot is used for this.
 
 ### Demo
 Short demo of current state, max. 2 minutes per person
