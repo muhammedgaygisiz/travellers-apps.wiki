@@ -29,7 +29,7 @@ Last update 16.04.2026
 |------|-------------|--------|--------|
 |Have a look at the competition | Mo / Daniel | :x: | - |
 |Organize reviews for localization files | Mo | :clock9: | 23.04.2026 |
-|Register appname | Mo / Daniel | :x: | 15.06.2026 |
+|Register appname | Mo / Daniel | :clock9: | 15.06.2026 |
 
 **Status Legend**
 :x: - Open / Not yet started
