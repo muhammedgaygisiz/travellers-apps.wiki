@@ -27,9 +27,9 @@ Last update 16.04.2026
 ### Tasks
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
-|Have a look at the competition | Mo / Daniel | :x: | - |
+|Have a look at the competition | Mo / Daniel | :clock9: | - |
 |Organize reviews for localization files | Mo | :clock9: | 23.04.2026 |
-|Register appname | Mo / Daniel | :clock9: | 15.06.2026 |
+|Register appname | Mo / Daniel | :white_check_mark: | 15.06.2026 |
 
 **Status Legend**
 :x: - Open / Not yet started
