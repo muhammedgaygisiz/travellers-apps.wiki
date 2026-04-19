@@ -42,6 +42,7 @@ Last update 16.04.2026
 * Eid Campagne: Just 3 Stories missing, one big (internationalization). Afterwards Mo will help in Business Features.
   * Internationalization finished -> Json Files were generated with AI, needs checking.
   * Web-Version supports it, apps in progress.
+* Trademarks: Asked for an offer at IFJ to register trademark internationally.
 
 ### Overlaps to consider
 * Internationalization had an impact on the story of Säm.
