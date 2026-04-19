@@ -25,9 +25,16 @@ Last update 16.04.2026
 * Register appname
 
 ### Tasks
-* Have a look at the competition -> Dani & Mo
-* Organize reviews for localization files -> Mo
-* Register appname -> Dani & Mo
+| Task | Responsible | Status | Due to |
+|------|-------------|--------|--------|
+|Have a look at the competition | Mo / Daniel | :x: | - |
+|Organize reviews for localization files | Mo | :clock9: | 23.04.2026 |
+|Register appname | Mo / Daniel | :x: | 15.06.2026 |
+
+**Status Legend**
+:x: - Open / Not yet started
+:clock9: - In Progress
+:white_check_mark: - Done
 
 ### Status
 * Business Features: A regular meeting was setup and first meeting was done. 
