@@ -9,47 +9,34 @@ Day: Thursday
 Time: 20.00 - 20.30
 
 ## Topics
-Last update 16.04.2026
-* Should we do a pilot go live in one country? Which should it be? Candidate: Malta. - Mo does communication
-  * Malta is not an option, need to think of an alternative
-* Short Business Analysis about pilot. -> Mo and Dani will have a look at it.
-* Two new potential devs from Italy, interested in participating.
-* There is an app that has a similar scope. -> Mo and Dani will have a look at it. Potentially there are even more and active once. 
-  * The app is not further developed. (Called Eaten.io)
-  * Only iOS App available, Android link is dead. Only version without login possible.
-  * The did a founding once
-  * Development was stopped 5 years ago
+Last update 30.04.2026
+* There are some must dos before going live
+  * E-Mail verification -> Test missing
+  * App-Check to avoid API-Misuse of firebase -> https://github.com/muhammedgaygisiz/travellers-apps/issues/798
+  * Onoarding assistant -> Maybe nice to have, we‘ll see how we move forward
+* Short Business Analysis about pilot. -> Mo and Dani will have a look at it, after Mo‘s vacation, Daniel creates a story
+* Two new potential devs from Italy, interested in participating. -> Onboarding successful. Already having issues to solve
 * Eid Campagne: Mo‘s father is actively supporting the contact to the interested party.
-* New Social Media Responsible needs to be found and defined
+* New Social Media Responsible needs to be found and defined -> potential candidate found.
 * Mo is organizing PixelArts for Trophys
-* Register appname
+* Register appname -> Call from IFJ but could not be attented. Mail was sent.
 
 ### Tasks
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
-|Have a look at the competition | Mo / Daniel | :clock9: | - |
+|Have a look at the competition | Mo / Daniel | :white_check_mark: | - |
 |Organize reviews for localization files | Mo | :clock9: | 23.04.2026 |
-|Register appname | Mo / Daniel | :white_check_mark: | 15.06.2026 |
+|Register appname | Mo / Daniel | :clock9: | 15.06.2026 |
 
 **Status Legend**
 :x: - Open / Not yet started
 :clock9: - In Progress
 :white_check_mark: - Done
 
-### Status
-* Business Features: A regular meeting was setup and first meeting was done. 
-  * First two epics were defined. Needs to be refined (next week). 
-* Eid Campagne: Just 3 Stories missing, one big (internationalization). Afterwards Mo will help in Business Features.
-  * Internationalization finished -> Json Files were generated with AI, needs checking.
-  * Web-Version supports it, apps in progress.
-* Trademarks: Asked for an offer at IFJ to register trademark internationally.
-
-### Overlaps to consider
-* Internationalization had an impact on the story of Säm.
-
-### Priorization
-1. Resolve iternationalization conflict with first Business Feature Story.
-1. Refine epics -> previous slot is used for this.
+### Epic state
+Use epic board: https://github.com/users/muhammedgaygisiz/projects/4/views/8
+* Business Features: Change of responsibility -> Mo
+  * First two epics were defined. First was refined and partially implemented. Second still completely open. 
 
 ### Demo
 Short demo of current state, max. 2 minutes per person
