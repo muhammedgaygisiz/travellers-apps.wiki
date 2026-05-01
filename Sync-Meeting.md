@@ -12,9 +12,9 @@ Time: 20.00 - 20.30
 Last update 30.04.2026
 * There are some must dos before going live
   * E-Mail verification -> Test missing
-  * App-Check to avoid API-Misuse of firebase -> https://github.com/muhammedgaygisiz/travellers-apps/issues/798
+  * App-Check to avoid API-Misuse of firebase -> [#798](https://github.com/muhammedgaygisiz/travellers-apps/issues/798)
   * Onoarding assistant -> Maybe nice to have, we‘ll see how we move forward
-* Short Business Analysis about pilot. -> Mo and Dani will have a look at it, after Mo‘s vacation, Daniel creates a story
+* Short Business Analysis about pilot. -> Story created: [#829](https://github.com/muhammedgaygisiz/travellers-apps/issues/829)
 * Two new potential devs from Italy, interested in participating. -> Onboarding successful. Already having issues to solve
 * Eid Campagne: Mo‘s father is actively supporting the contact to the interested party.
 * New Social Media Responsible needs to be found and defined -> potential candidate found.
