@@ -19,7 +19,6 @@ Last update 03.09.2026
 ### Tasks
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
-| Have a look at the competition | Mo / Daniel | :white_check_mark: | - |
 | Register appname | Mo / Daniel | :clock9: | 30.09.2026 |
 
 **Status Legend**
