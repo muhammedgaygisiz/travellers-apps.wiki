@@ -19,7 +19,7 @@ Last update 03.09.2026
 ### Tasks
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
-| Register appname | Mo / Daniel | :clock9: | 30.09.2026 |
+| Register appname | Mo / Daniel | :x: | 30.09.2026 |
 
 **Status Legend**
 :x: - Open / Not yet started
