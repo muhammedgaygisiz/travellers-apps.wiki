@@ -14,7 +14,7 @@ Last update 03.09.2026
 * Short Business Analysis about pilot. -> Story created: [#829](https://github.com/muhammedgaygisiz/travellers-apps/issues/829)
 * New Social Media Responsible needs to be found and defined -> potential candidate found.
 * Mo is organizing PixelArts for Trophys
-* Register appname -> Call from IFJ but could not be attented. Mail was sent. -> critical ⚠️ 
+* Register appname -> Call from IFJ but could not be attented. Mail was sent. -> critical ⚠️ -> [#1462](https://github.com/muhammedgaygisiz/travellers-apps/issues/1462)
 
 ### Tasks
 | Task | Responsible | Status | Due to |
