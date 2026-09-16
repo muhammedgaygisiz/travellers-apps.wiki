@@ -19,7 +19,7 @@ Last update 03.09.2026
 * P0 follow up issues on epic [#907](https://github.com/muhammedgaygisiz/travellers-apps/issues/907) to Apple Review are now higher prio.
 * Idea: Stickers in Bern
 * Definition of Goals until end of 2026 and mid 2027. Ideas
-  * Supscription: Free / Pro Users
+  * Supscription: Free / Pro Users or Buyable BiteTrails
   * Create Menu from photo of menu
   * Automatically Pre-Fill Bite Information from Picture and GPS (Menu Name guessing / Restaurant Guessing, etc.)
   * Create special case Bites: Buffet, Fixed Menues, Temporary offers (e.g. autumn Wild), Multiple images for same bite, etc.
