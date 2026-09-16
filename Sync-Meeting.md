@@ -10,10 +10,9 @@ Time: 20.00 - 20.30
 
 ## Topics
 Last update 03.09.2026
-* We are live. Android review passed. Apple Review pending. 
+* We are live.
 * Short Business Analysis about pilot. -> Story created: [#829](https://github.com/muhammedgaygisiz/travellers-apps/issues/829)
 * New Social Media Responsible needs to be found and defined -> potential candidate found.
-* Mo is organizing PixelArts for Trophys
 * Register appname -> Call from IFJ but could not be attented. Mail was sent. -> critical ⚠️ -> [#1462](https://github.com/muhammedgaygisiz/travellers-apps/issues/1462) -> https://claude.ai/share/c48cbbfa-ebda-4333-aefe-cd2dc0be3e2e
 * Use Cases all on L0. Cleanup for Logseq. New Epics and Stories created. Still 4 Use Cases not written. 
 
