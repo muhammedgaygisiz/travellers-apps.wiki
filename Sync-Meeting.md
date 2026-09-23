@@ -31,6 +31,7 @@ Last update 03.09.2026
 |------|-------------|--------|--------|
 | Register appname | Mo / Daniel | ✅  | 30.09.2026 |
 | Definition of Goals | Mo / Daniel | :x: | 31.10.2026 |
+| Register appname in EUIPO | Mo / Daniel | :x:  | 23.03.2027 |
 
 **Status Legend**
 :x: - Open / Not yet started
