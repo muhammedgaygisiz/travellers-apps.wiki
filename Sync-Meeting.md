@@ -13,7 +13,6 @@ Last update 03.09.2026
 * We are live.
 * Short Business Analysis about pilot. -> Story created: [#829](https://github.com/muhammedgaygisiz/travellers-apps/issues/829)
 * New Social Media Responsible needs to be found and defined -> potential candidate found.
-* Register appname -> Call from IFJ but could not be attented. Mail was sent. -> critical ⚠️ -> [#1462](https://github.com/muhammedgaygisiz/travellers-apps/issues/1462) -> https://claude.ai/share/c48cbbfa-ebda-4333-aefe-cd2dc0be3e2e
 * Use Cases all on L0. Cleanup for Logseq. New Epics and Stories created. Still 4 Use Cases not written.
 * QR Code Use Case (UC - Order At The Table Through A QR Code.md) stills needs some refinement and "simulated-testing" to uncover gaps.
 * P0 follow up issues on epic [#907](https://github.com/muhammedgaygisiz/travellers-apps/issues/907) to Apple Review are now higher prio.
@@ -30,7 +29,7 @@ Last update 03.09.2026
 ### Tasks
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
-| Register appname | Mo / Daniel | :x: | 30.09.2026 |
+| Register appname | Mo / Daniel | ✅  | 30.09.2026 |
 | Definition of Goals | Mo / Daniel | :x: | 31.10.2026 |
 
 **Status Legend**
