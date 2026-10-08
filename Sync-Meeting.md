@@ -32,6 +32,7 @@ Last update 03.09.2026
 | Register appname | Mo / Daniel | ✅  | 30.09.2026 |
 | Definition of Goals | Mo / Daniel | 🕘 | 31.10.2026 |
 | Register appname in EUIPO | Mo / Daniel | :x:  | 23.03.2027 |
+| Find fix time for BiteTribe (3-4h / week) | Mo / Daniel | :x:  | 31.012.2026 |
 
 **Status Legend**
 :x: - Open / Not yet started
