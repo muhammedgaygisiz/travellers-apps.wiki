@@ -9,13 +9,13 @@ Day: Thursday
 Time: 20.00 - 20.30
 
 ## Topics
-Last update 03.09.2026
+Last update 15.10.2026
 * We are live.
 * Short Business Analysis about pilot. -> Story created: [#829](https://github.com/muhammedgaygisiz/travellers-apps/issues/829)
-* New Social Media Responsible needs to be found and defined -> Candidate accepted
+* Social media channels work fine
 * P0 follow up issues on epic [#907](https://github.com/muhammedgaygisiz/travellers-apps/issues/907) to Apple Review are now higher prio.
 * Idea: Stickers in Bern
-* Search for timeslot for brainstorming about goals. Targetting weekend of 17 / 18 Oct.
+* Search for timeslot for brainstorming about goals. Targetting weekend of 17 / 18 Oct. 
 * Definition of Goals until end of 2026 and mid 2027. Ideas
   * Supscription: Free / Pro Users or Buyable BiteTrails
   * Create Menu from photo of menu
@@ -24,15 +24,15 @@ Last update 03.09.2026
   * Social Media Integration: Share Bite in Instagram. (Potentially also public in BiteTribe Social Media Channel with creator name)
   * Use Swiss infrastructure to provide high protection of personal data.
   * Quality Gate for Bites: Goal: No illegal content is uplaoded, especially pictures
-* Idea: Take Social Media Responsible to this meeting -> Decision next time. Also present pitch.
+* Idea: Take Social Media Responsible to this meeting -> Decision, ok, invitiation when Mo is back.
 
 ### Tasks
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
 | Register appname | Mo / Daniel | ✅  | 30.09.2026 |
-| Definition of Goals | Mo / Daniel | 🕘 | 31.10.2026 |
+| Definition of Goals | Mo / Daniel | 🕘 | 31.11.2026 |
 | Register appname in EUIPO | Mo / Daniel | :x:  | 23.03.2027 |
-| Find fix time for BiteTribe (3-4h / week) | Mo / Daniel | :x:  | 31.012.2026 |
+| Find fix time for BiteTribe (3-4h / week) | Mo / Daniel | :x:  | 31.12.2026 |
 
 **Status Legend**
 :x: - Open / Not yet started
