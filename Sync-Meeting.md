@@ -25,6 +25,7 @@ Last update 05.11.2026
 * Idea of a LinkeIn Profile -> [Document](https://docs.google.com/document/d/17UjJiZtwk8qYBQJMWqdi4SjIFmHFjE-6/edit?usp=drive_link&ouid=103551242068978420599&rtpof=true&sd=true)
   * Rough idea: Create Funder Side (with current Picture, etc.) and an Enterprise Site (content managed by marketing)
   * Payment Marketing idea: Share in Company based on KPI (needs further refinement)
+  * Targeted: 1.1.2027
 
 ### Tasks
 | Task | Responsible | Status | Due to |
