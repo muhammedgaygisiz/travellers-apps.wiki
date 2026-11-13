@@ -11,21 +11,18 @@ Time: 20.00 - 20.30
 ## Topics
 Last update 05.11.2026
 * Short Business Analysis about pilot. -> Story created: [#829](https://github.com/muhammedgaygisiz/travellers-apps/issues/829)
-* Story / Epic for further retention measures required. People like the application but do not post regularly. (Currently Day 1 and Day 7 after registration a mail a sent)
-* Story / Epic for persons that unregister and then register again. Currently treated as new customer. (i.E. Facebook, data is saved for X days and restored on demand. Does not count as new in this time, otherwise as new)
-* Social media channels work fine, but not consistent.
-* Idea: Stickers in Bern
-* Search for timeslot for brainstorming about goals. 
-* Definition of Goals until end of 2026 and mid 2027. Ideas
+* Retention Epic created [#2000](https://github.com/muhammedgaygisiz/travellers-apps/issues/2000)
+* Created feature for bring back deleted users [#2001](https://github.com/muhammedgaygisiz/travellers-apps/issues/2001)
+* Idea: Stickers in Bern -> Focus Asia now. If successful: focus Switzerland beginning of 2027 (ideas: Solothurn, Bern, Wankdorf, Zürich, Altstetten, Oerlikon, Lausanne) and Germany (Köln, Hamburg) -> **Created project Stickers in Bitetribe Claude Code.**
+* Search for timeslot for brainstorming about KPIs. 
+* Definition of functional goals until mid 2027. Ideas
   * Supscription: Free / Pro Users or Buyable BiteTrails
   * Create Menu from photo of menu
   * Automatically Pre-Fill Bite Information from Picture and GPS (Menu Name guessing / Restaurant Guessing, etc.)
   * Create special case Bites: Buffet, Fixed Menues, Temporary offers (e.g. autumn Wild), Multiple images for same bite, etc.
-  * Social Media Integration: Share Bite in Instagram. (Potentially also public in BiteTribe Social Media Channel with creator name)
   * Use Swiss infrastructure to provide high protection of personal data.
-  * Quality Gate for Bites: Goal: No illegal content is uplaoded, especially pictures
-* Idea: Take Social Media Responsible to this meeting -> Decision, ok, invitiation when Mo is back.
-* Idea of a LinkeIn Profile for BiteTribe will be presented shortly
+  * Quality Gate for Bites: Goal: No illegal content is uploaded, especially pictures
+* Idea of a LinkeIn Profile -> [Document](https://docs.google.com/document/d/17UjJiZtwk8qYBQJMWqdi4SjIFmHFjE-6/edit?usp=drive_link&ouid=103551242068978420599&rtpof=true&sd=true)
 
 ### Tasks
 | Task | Responsible | Status | Due to |
