@@ -28,13 +28,7 @@ Last update 05.11.2026
   * Targeted: 1.1.2027
 
 ### Roadmap Creation of GmbH
-* Register at EUIPO until End of 2026 (Application, not Registration)
-* Mid of March start with Application of GmbH through IFJ
-  * Do we want a physical office or just a mailbox?
-  * Find fix time for BiteTribe (3-4h / week)
-  * Founder split (tendency 50/50)
-  * Create budget for costs (foundation, one-time-deposit, mailbox/office, etc.)
-  * Role-distribution (CEO, CTO, etc.) required?
+Moved to [Docs](https://docs.google.com/document/d/1jBBA7biwejhJfhDZVaqUWJb1rLUDVffvg63u8YODr6Y/edit?usp=drive_link)
 
 ### Tasks
 | Task | Responsible | Status | Due to |
