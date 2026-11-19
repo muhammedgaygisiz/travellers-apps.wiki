@@ -9,9 +9,10 @@ Day: Thursday
 Time: 20.00 - 20.30
 
 ## Topics
-Last update 05.11.2026
+Last update 19.11.2026
+* Epic [#2123](https://github.com/muhammedgaygisiz/travellers-apps/issues/2123) created.
 * Short Business Analysis about pilot. -> Story created: [#829](https://github.com/muhammedgaygisiz/travellers-apps/issues/829)
-* Retention Epic created [#2000](https://github.com/muhammedgaygisiz/travellers-apps/issues/2000)
+* Retention Epic created [#2000](https://github.com/muhammedgaygisiz/travellers-apps/issues/2000) 
 * Created feature for bring back deleted users [#2001](https://github.com/muhammedgaygisiz/travellers-apps/issues/2001)
 * Idea: Stickers in Bern -> Focus Asia now. If successful: focus Switzerland beginning of 2027 (ideas: Solothurn, Bern, Wankdorf, Zürich, Altstetten, Oerlikon, Lausanne) and Germany (Köln, Hamburg) -> **Created project Stickers in Bitetribe Claude Code.**
 * Search for timeslot for brainstorming about KPIs. 
@@ -26,6 +27,7 @@ Last update 05.11.2026
   * Rough idea: Create Funder Side (with current Picture, etc.) and an Enterprise Site (content managed by marketing)
   * Payment Marketing idea: Share in Company based on KPI (needs further refinement)
   * Targeted: 1.1.2027
+  * Question: Does the Enterprise in LinkedIn need to be registered as such? 
 
 ### Roadmap Creation of GmbH
 Moved to [Docs](https://docs.google.com/document/d/1jBBA7biwejhJfhDZVaqUWJb1rLUDVffvg63u8YODr6Y/edit?usp=drive_link)
@@ -34,7 +36,6 @@ Moved to [Docs](https://docs.google.com/document/d/1jBBA7biwejhJfhDZVaqUWJb1rLUD
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
 | Register appname | Mo / Daniel | ✅  | 30.09.2026 |
-| Definition of Goals | Mo / Daniel | 🕘 | 31.11.2026 |
 | Register appname in EUIPO | Mo / Daniel | :x:  | 23.03.2027 |
 | Find fix time for BiteTribe (3-4h / week) | Mo / Daniel | :x:  | 31.12.2026 |
 
