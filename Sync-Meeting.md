@@ -39,7 +39,7 @@ Moved to [Docs](https://docs.google.com/document/d/1jBBA7biwejhJfhDZVaqUWJb1rLUD
 | Task | Responsible | Status | Due to |
 |------|-------------|--------|--------|
 | Register appname | Mo / Daniel | ✅  | 30.09.2026 |
-| Register appname in EUIPO | Mo / Daniel | :x:  | 23.03.2027 |
+| Register appname in EUIPO | Mo / Daniel | ✅  | 23.03.2027 |
 | Find fix time for BiteTribe (3-4h / week) | Mo / Daniel | :x:  | 31.12.2026 |
 
 **Status Legend**
