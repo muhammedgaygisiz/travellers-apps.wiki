@@ -8,6 +8,9 @@ Day: Thursday
 
 Time: 20.00 - 20.30
 
+## Open Decisions
+Take [Claude Project](https://claude.ai/project/01a20749-9b3b-7614-8b28-4fc19a8179ee) as a base to shape and do decisions in each session.
+
 ## Topics
 Last update 19.11.2026
 * Epic [#2123](https://github.com/muhammedgaygisiz/travellers-apps/issues/2123) created.
